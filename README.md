@@ -1,16 +1,13 @@
-## Hi there 👋
+## hello from Australia, i'm SassMew46 👋
 
-<!--
-**SassMew46/SassMew46** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Exploring memory safety, systems programming, and high-performance CLI tools. Based in Australia.
 
-Here are some ideas to get you started:
+- 📚 Currently reading whatever the docs link to
+- 🧩 I like small tools that do one thing well
+- ✨ I prefer boring solutions that work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=SassMew46&hide_border=true&theme=react" alt="Contribution graph" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=SassMew46&hide_border=true&theme=onedark" alt="Commit streak" />
+
+<img src="https://img.shields.io/badge/Git-f778ba?style=for-the-badge&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/Rust-f778ba?style=for-the-badge&logoColor=white" alt="Rust" /> <img src="https://img.shields.io/badge/WebAssembly-f778ba?style=for-the-badge&logoColor=white" alt="WebAssembly" />
